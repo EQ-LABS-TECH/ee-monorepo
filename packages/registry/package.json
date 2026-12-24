@@ -13,8 +13,8 @@
   },
   "devDependencies": {
     "@eq-labs/config-typescript": "workspace:*",
-    "typescript": "7.0.2",
-    "eslint": "10.14.0",
+    "typescript": "7.1.2",
+    "eslint": "10.17.0",
     "@eq-labs/config-eslint": "workspace:*"
   }
 }
